@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Project 1",
+        "database_id": "",
+        "filter": {
+            "property": "Status",
+            "status": {
+                "equals": "Backlog"
+            }
+        }
+    },
+    {
+        "name": "Project 2",
+        "database_id": "",
+        "filter": {
+            "property": "Status",
+            "status": {
+                "equals": "Backlog"
+            }
+        }
+    },
+    {
+        "name": "Project 3",
+        "database_id": "",
+        "filter": {
+            "property": "Status",
+            "status": {
+                "equals": "Backlog"
+            }
+        }
+    }
+]
